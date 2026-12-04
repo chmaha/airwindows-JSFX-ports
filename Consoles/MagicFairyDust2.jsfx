@@ -1,6 +1,8 @@
-Version: 1.0
+Version: 1.1
 desc:MagicFairyDust2 Console Saturation (chmaha)
 author: chmaha
+changelog:
+  Performance improvements
 about:
   Uses DSP from airwindows "ChannelX" by Chris Johnson
   https://github.com/airwindows/airwindows/tree/master/plugins/LinuxVST/src/ChannelX (MIT License)
