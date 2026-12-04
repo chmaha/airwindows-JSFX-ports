@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="chmaha airwindows JSFX Ports" commit="d08294456a32361efcaa2464642c65864610515c">
+<index version="1" name="chmaha airwindows JSFX Ports" commit="b3f5640921d6d24712c8b50c6305bd204ab94fe0">
   <category name="Consoles">
     <reapack name="Analog-a-licious.jsfx" type="effect" desc="Analog-a-licious Console Colors (chmaha)">
       <metadata>
@@ -223,6 +223,10 @@
       </metadata>
       <version name="1.0" author="chmaha" time="2026-09-01T19:59:28Z">
         <source>https://github.com/chmaha/airwindows-JSFX-ports/raw/36aa03be04709e89813896732b3c5a3242c0affb/Consoles/MagicFairyDust2.jsfx</source>
+      </version>
+      <version name="1.1" author="chmaha" time="2026-12-04T17:07:49Z">
+        <changelog><![CDATA[Performance improvements]]></changelog>
+        <source>https://github.com/chmaha/airwindows-JSFX-ports/raw/b3f5640921d6d24712c8b50c6305bd204ab94fe0/Consoles/MagicFairyDust2.jsfx</source>
       </version>
     </reapack>
     <reapack name="Octo4_Console.jsfx" type="effect" desc="Octo4 Console (chmaha)">
